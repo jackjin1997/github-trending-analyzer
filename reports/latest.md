@@ -1,97 +1,93 @@
-# GitHub Trending 中文报告 (2026-12-07)
+# GitHub Trending 中文报告 (2026-12-14)
 
 ## 📅 Part 1: Full Trending Lists
 
 ### Daily
-- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-- **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-- **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — Bitcoin Core integration/staging tree
-- **[thesysdev/openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
-- **[Infisical/infisical](https://github.com/Infisical/infisical)** — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — Local inference engine optimized for NVIDIA Blackwell
-- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-- **[jundot/omlx](https://github.com/jundot/omlx)** — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-- **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** — A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
-- **[flectar/mail](https://github.com/flectar/mail)** — Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
-- **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** — Make Any Website into CLI & Use your logged-in browser by AI agent.
-- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — Chrome DevTools for coding agents
-- **[avelino/awesome-go](https://github.com/avelino/awesome-go)** — A curated list of awesome Go frameworks, libraries and software
-- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+- **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** — Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** — Minecraft 26.3 rewritten in Rust.
+- **[openai/skills](https://github.com/openai/skills)** — Skills Catalog for Codex
+- **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** — Hundreds of models & providers. One command to find what runs on your hardware.
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — The agent that grows with you
+- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** — qBittorrent BitTorrent client
+- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** — Examples and guides for using the OpenAI API
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** — Display and control your Android device
 
 ### Weekly
-- **[anthropics/formal-math](https://github.com/anthropics/formal-math)** — No description
-- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- **[thesysdev/openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
-- **[stablyai/orca](https://github.com/stablyai/orca)** — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-- **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** — A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
-- **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** — AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** — Autonomous Hacking Agent for Red Team
 - **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — Local inference engine optimized for NVIDIA Blackwell
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-- **[cursor/plugins](https://github.com/cursor/plugins)** — Cursor plugin specification and official plugins
-- **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-- **[obra/superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works.
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- **[stablyai/orca](https://github.com/stablyai/orca)** — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+- **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+- **[thesysdev/openui](https://github.com/thesysdev/openui)** — The Open Standard for Generative UI
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — No description
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — Hindsight: Agent Memory That Learns
+- **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** — Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+- **[xtool-org/xtool](https://github.com/xtool-org/xtool)** — Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 ### Monthly
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 - **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-- **[backnotprop/plannotator](https://github.com/backnotprop/plannotator)** — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
-- **[anthropics/skills](https://github.com/anthropics/skills)** — Public repository for Agent Skills
 - **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 - **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 - **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** — The best way to control Claude Code, Codex and more from any computer or phone
-- **[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)** — Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
-- **[obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)** — Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** — Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- **[cursor/plugins](https://github.com/cursor/plugins)** — Cursor plugin specification and official plugins
+- **[anthropics/skills](https://github.com/anthropics/skills)** — Public repository for Agent Skills
 - **[obra/superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works.
-- **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — Open-source Grok Bot alternative with a virtual machine that bots can use
-- **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** — Truly independent web browser
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** — Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+- **[stablyai/orca](https://github.com/stablyai/orca)** — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** — Truly independent web browser
 
 ### Cross-list Duplicates
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — appears in W, M
-- **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** — appears in W, M
-- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — appears in D, W
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** — appears in W, M
-- **[obra/superpowers](https://github.com/obra/superpowers)** — appears in W, M
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** — appears in W, M
-- **[thesysdev/openui](https://github.com/thesysdev/openui)** — appears in D, W
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — appears in D, W
+- **[stablyai/orca](https://github.com/stablyai/orca)** — appears in W, M
 
 ## 🏗️ Part 2: Categorized Analysis
 
 ### ⌨️ Terminal Agents & AI Coding
 | Project | Span | Description |
 | :--- | :---: | :--- |
-| **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** | D | Autonomous Hacking Agent for Red Team |
-| **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** | D | Chrome DevTools for coding agents |
+| **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** | D | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
+| **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** | W | Autonomous Hacking Agent for Red Team |
 | **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** | M | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| **[Infisical/infisical](https://github.com/Infisical/infisical)** | D | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** | M | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** | D | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** | W | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
+| **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** | D | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | D | The agent that grows with you |
+| **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** | W | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. |
+| **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** | W | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
 | **[anthropics/skills](https://github.com/anthropics/skills)** | M | Public repository for Agent Skills |
-| **[backnotprop/plannotator](https://github.com/backnotprop/plannotator)** | M | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. |
-| **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** | W | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
-| **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** | W/M | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
-| **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** | W/M | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
-| **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** | D | Make Any Website into CLI & Use your logged-in browser by AI agent. |
+| **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** | M | 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export. |
+| **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** | M | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
+| **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** | W | Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. |
+| **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** | W | Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. |
+| **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** | M | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
+| **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** | D | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** | W | Hindsight: Agent Memory That Learns |
 | **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** | M | Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. |
-| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | W/M | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
-| **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | M | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| **[obra/superpowers](https://github.com/obra/superpowers)** | W/M | An agentic skills framework & software development methodology that works. |
-| **[obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)** | M | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
+| **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** | W | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| **[mksglu/context-mode](https://github.com/mksglu/context-mode)** | D/W | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | M | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| **[obra/superpowers](https://github.com/obra/superpowers)** | M | An agentic skills framework & software development methodology that works. |
+| **[openai/skills](https://github.com/openai/skills)** | D | Skills Catalog for Codex |
 | **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** | M | The best way to control Claude Code, Codex and more from any computer or phone |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | W | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| **[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)** | M | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
-| **[tt-a1i/archify](https://github.com/tt-a1i/archify)** | D | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | W/M | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
+| **[tt-a1i/archify](https://github.com/tt-a1i/archify)** | W | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
+| **[xtool-org/xtool](https://github.com/xtool-org/xtool)** | W | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
 
 ### 🛡️ Autonomous Security
 | Project | Span | Description |
@@ -101,20 +97,20 @@
 ### 🧠 Memory & Knowledge Management
 | Project | Span | Description |
 | :--- | :---: | :--- |
-| **[flectar/mail](https://github.com/flectar/mail)** | D | Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. |
+| — | — | — |
 
 ### ⚙️ AI Infra & Protocols
 | Project | Span | Description |
 | :--- | :---: | :--- |
+| **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** | D | Hundreds of models & providers. One command to find what runs on your hardware. |
+| **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** | M | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
 | **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** | M | Truly independent web browser |
-| **[Niko1221/Strata](https://github.com/Niko1221/Strata)** | D | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
-| **[avelino/awesome-go](https://github.com/avelino/awesome-go)** | D | A curated list of awesome Go frameworks, libraries and software |
-| **[jesdga95/basalt](https://github.com/jesdga95/basalt)** | D/W | Local inference engine optimized for NVIDIA Blackwell |
-| **[jundot/omlx](https://github.com/jundot/omlx)** | D | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
-| **[kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)** | W | A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 |
-| **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** | D | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| **[p-e-w/heretic](https://github.com/p-e-w/heretic)** | W/M | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
-| **[unslothai/unsloth](https://github.com/unslothai/unsloth)** | D | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| **[Niko1221/Strata](https://github.com/Niko1221/Strata)** | W | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| **[jesdga95/basalt](https://github.com/jesdga95/basalt)** | W | Local inference engine optimized for NVIDIA Blackwell |
+| **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** | W | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| **[p-e-w/heretic](https://github.com/p-e-w/heretic)** | M | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more |
+| **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** | D | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| **[unslothai/unsloth](https://github.com/unslothai/unsloth)** | W | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 
 ### 🔓 Prompt Engineering & Data
 | Project | Span | Description |
@@ -124,15 +120,16 @@
 ### 🛠️ Productivity & Specialized Apps
 | Project | Span | Description |
 | :--- | :---: | :--- |
-| **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** | M | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. |
-| **[anthropics/formal-math](https://github.com/anthropics/formal-math)** | W | No description |
-| **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** | D | Bitcoin Core integration/staging tree |
-| **[cursor/plugins](https://github.com/cursor/plugins)** | W | Cursor plugin specification and official plugins |
+| **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** | D | Display and control your Android device |
+| **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** | D | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. |
+| **[andrewyng/openworker](https://github.com/andrewyng/openworker)** | W | No description |
+| **[cursor/plugins](https://github.com/cursor/plugins)** | M | Cursor plugin specification and official plugins |
+| **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** | D | Minecraft 26.3 rewritten in Rust. |
 | **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** | M | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** | D | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python |
-| **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | M | Open-source Grok Bot alternative with a virtual machine that bots can use |
-| **[thesysdev/openui](https://github.com/thesysdev/openui)** | D/W | The Open Standard for Generative UI |
-| **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** | W | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 |
+| **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** | W | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** | D | Examples and guides for using the OpenAI API |
+| **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** | D | qBittorrent BitTorrent client |
+| **[thesysdev/openui](https://github.com/thesysdev/openui)** | W | The Open Standard for Generative UI |
 
 ## 💡 Part 3: Strategic Insights
 
